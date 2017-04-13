@@ -1,0 +1,13 @@
+# 12 DAILY PRINCIPLES
+- Be Johnson
+- Engage mind, body, and soul
+- Commit, and show up early
+- It’s go time: all or nothing
+- Show and express gratitude
+- Take a calculated risk
+- Be kind
+- Stay curious. Never assume. Ask questions
+- Seek balance
+- Be generous with your time and energy
+- Take initiative. Act. Make it happen
+- Always learn something new, and refine what you already know
