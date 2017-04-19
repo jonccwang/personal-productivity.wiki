@@ -7,7 +7,7 @@
 - Take a calculated risk
 - Be kind
 - Stay curious. Never assume. Ask questions
-- Seek balance
+- Make SMART goals. What **results** do you want?
 - Be generous with your time and energy
-- Take initiative. Act. Make it happen
+- Push **yourself** to take initiative. Act. Make it happen
 - Always learn something new, and refine what you already know
