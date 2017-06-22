@@ -4,6 +4,6 @@
 `1 min` Drink 1 cup of water  
 `20 min` Power yoga stretching  
 `15 min` Read while eating breakfast  
-`5 min` Play brain training games  
-`5 min` Write down 3 gratitudes  
-`10 min` Plan out today’s list of things to do, then write down 1, 2, 3 next to the 3 highest priority things that need to be done to make progress on your projects
+`5 min` 5 Minute Journal: What would make today great? What are you grateful for? Affirmations.
+`5 min` Play brain training games
+`10 min` Look at personal Scrum board, plan 3 highest priority things that need to be done today to make progress on your work / projects
