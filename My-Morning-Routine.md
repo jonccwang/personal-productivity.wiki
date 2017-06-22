@@ -1,8 +1,12 @@
 # MY MORNING ROUTINE
 
 `1 min` Make your bed  
+## Body
 `1 min` Drink 1 cup of water  
 `20 min` Power yoga stretching  
+`2 min` Wash face
+
+## Mind
 `15 min` Read while eating breakfast  
 `5 min` 5 Minute Journal: What would make today great? What are you grateful for? Affirmations  
 `5 min` Play brain training games  
